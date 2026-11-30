@@ -6,9 +6,6 @@ I'm a Master's student at the **University of Electronic Science and Technology 
 - **LLM Inference Optimization**: Exploring efficient serving, inference acceleration, and system-level optimizations for large models.
 - **AI Agents**: Building and studying autonomous, reliable agentic workflows and reasoning systems.
 
-### 🛠️ Open Source
-- Active contributor to **[vllm-omni](https://github.com/vllm-project/vllm-omni)** — helping push forward efficient multimodal/omni-model serving.
-
 ### 📫 Get in Touch
 I'm always open to discussing LLM systems, agent architectures, or potential collaborations. Feel free to reach out!
 - **Email**: [haochongliao@outlook.com](mailto:haochongliao@outlook.com)
