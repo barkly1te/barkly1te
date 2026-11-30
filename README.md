@@ -1,6 +1,6 @@
 # Hi there, I'm Haochong Liao 👋
 
-I'm a Master's student at the **University of Electronic Science and Technology of China (UESTC)**. My work sits at the intersection of high-performance AI systems and intelligent applications—I enjoy making large models run faster and think smarter.
+I'm a Master's student at the **University of Electronic Science and Technology of China (UESTC)**. My work sits at the intersection of high-performance AI systems and intelligent applications—I enjoy making large models run faster and think smarter.I hope that open source can help more people achieve their dreams.
 
 ### 🔭 Focus Areas
 - **LLM Inference Optimization**: Exploring efficient serving, inference acceleration, and system-level optimizations for large models.
