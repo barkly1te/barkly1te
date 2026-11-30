@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Haochong Liao 👋
 
-<!--
-**barkly1te/barkly1te** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master's student at the **University of Electronic Science and Technology of China (UESTC)**. My work sits at the intersection of high-performance AI systems and intelligent applications—I enjoy making large models run faster and think smarter.
 
-Here are some ideas to get you started:
+### 🔭 Focus Areas
+- **LLM Inference Optimization**: Exploring efficient serving, inference acceleration, and system-level optimizations for large models.
+- **AI Agents**: Building and studying autonomous, reliable agentic workflows and reasoning systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Open Source
+- Active contributor to **[vllm-omni](https://github.com/vllm-project/vllm-omni)** — helping push forward efficient multimodal/omni-model serving.
+
+### 📫 Get in Touch
+I'm always open to discussing LLM systems, agent architectures, or potential collaborations. Feel free to reach out!
+- **Email**: [haochongliao@outlook.com](mailto:haochongliao@outlook.com)
