@@ -7,7 +7,7 @@ I'm a Master's student at the **University of Electronic Science and Technology 
 - **AI Agents**: Building and studying autonomous, reliable agentic workflows and reasoning systems.
 
 ### 📫 Get in Touch
-I'm always open to discussing LLM systems, agent architectures, or potential collaborations. Feel free to reach out!
+I'm always open to discussing LLM systems, RSI, agent architectures, or potential collaborations. Feel free to reach out!
 - **Email**: [haochongliao@outlook.com](mailto:haochongliao@outlook.com)
 
 <p align="center">
